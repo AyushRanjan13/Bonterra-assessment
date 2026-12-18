@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "bonterra-case-worker": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "env": {
+        "BRIDGE_STAFF_ID": "staff_cb_case",
+        "BRIDGE_DB_PATH": "./data/bonterra.db"
+      }
+    },
+    "bonterra-program-manager": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "env": {
+        "BRIDGE_STAFF_ID": "staff_cb_mgr",
+        "BRIDGE_DB_PATH": "./data/bonterra.db"
+      }
+    },
+    "bonterra-finance-staff": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "env": {
+        "BRIDGE_STAFF_ID": "staff_cb_fin",
+        "BRIDGE_DB_PATH": "./data/bonterra.db"
+      }
+    }
+  }
+}
